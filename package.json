@@ -1,0 +1,36 @@
+{
+  "name": "dsh-ai-consult",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Let agents ask the AI accounts already connected in Settings > Subscriptions (ChatGPT/Codex, Grok, Gemini/Google AI Ultra, Claude, and others) for a second opinion, translation, or fact check, and list the models those accounts expose.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "ai",
+    "grok",
+    "chatgpt",
+    "gemini",
+    "claude",
+    "consult"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

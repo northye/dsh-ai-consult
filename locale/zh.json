@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI 咨询台",
+    "description": "让任意 DSH agent 在工作途中向设置 → 订阅里已登录的其他 AI 账号（ChatGPT/Codex、Grok、Gemini/Google AI Ultra、Claude 及其他）提问，并可列出这些账号提供的模型。新增 ask_ai 与 ai_catalog 工具；生图请使用订阅插件提供的 image_generate 工具。"
+  }
+}

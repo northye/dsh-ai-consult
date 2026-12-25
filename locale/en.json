@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI consult",
+    "description": "Ask other AI accounts already connected in Settings → Subscriptions (ChatGPT/Codex, Grok, Gemini/Google AI Ultra, Claude, and others) from any DSH agent, and list the models those accounts expose. Adds the ask_ai and ai_catalog tools. For image generation, use the image_generate tool supplied by the Subscriptions plugin."
+  }
+}
